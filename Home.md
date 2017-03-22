@@ -15,9 +15,10 @@ Right now it is **an experiment**. The hypothesis that this experiment is testin
 There are outstanding questions about how this should be used:
 
  * Should items in riot-meta represent:
-  * Features (expecting to represent potentially multiple changes to multiple platforms, potentially developed by separate people and deployed at separate times)
-  * Every one of the smallest-possible code changes required to implement said feature
-  * Something in between
+     * Features (expecting to represent potentially multiple changes to multiple platforms, potentially developed by separate people and deployed at separate times)
+     * Every one of the smallest-possible code changes required to implement said feature
+     * Something in between
  * How much do we need to proscribe linking between riot-meta issues and platform-specific issues?
-  * Probably not much
+     * Probably not much
  * How much value (vs how much overhead) does this add compared to using riot-web as a de-facto cross-platform feature development tracker?
+ * Should these features have priority tags associated with them?
